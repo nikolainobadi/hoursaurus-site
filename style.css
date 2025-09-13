@@ -1,0 +1,163 @@
+/* style.css */
+
+/* Import shared styles */
+@import url("shared.css");
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--header-footer-bg);
+    color: var(--on-primary);
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(11, 34, 57, 0.25);
+    flex-wrap: wrap;
+}
+
+header img {
+    max-height: 60px;
+    border-radius: 8px;
+    margin-right: 20px;
+    outline: 2px solid rgba(11, 34, 57, 0.15);
+    background: var(--cream);
+}
+
+header h1 {
+    flex-grow: 1;
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 10px 0;
+}
+
+/* Ensure links in header use on-primary color */
+header a {
+    color: var(--on-primary);
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+nav a {
+    padding: 10px 15px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--on-primary);
+    border: 1px solid rgba(11, 34, 57, 0.15);
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background: var(--cream);
+    color: var(--text-color);
+    outline: none;
+}
+
+/* Main content */
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+main p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Headings */
+h2, h3 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: var(--soft-navy);
+}
+
+/* Lists */
+ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Image container */
+.image-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.image-container div {
+    text-align: center;
+    max-width: 400px;
+    background: var(--surface-color);
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid rgba(11, 34, 57, 0.08);
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(11, 34, 57, 0.20);
+    margin-bottom: 10px;
+    background: var(--cream);
+}
+
+/* Footer */
+footer {
+    background-color: var(--header-footer-bg);
+    color: var(--on-primary);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 -2px 6px rgba(11, 34, 57, 0.25);
+}
+
+footer nav {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+footer a {
+    padding: 6px 10px;
+    color: var(--on-primary);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(11, 34, 57, 0.15);
+}
+
+footer a:hover,
+footer a:focus-visible {
+    background: var(--cream);
+    color: var(--text-color);
+    outline: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .image-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

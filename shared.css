@@ -1,0 +1,86 @@
+/* shared.css */
+
+/* Brand palette from logo */
+:root {
+    /* Core */
+    --bg-color: #B9D6E8;            /* soft sky blue */
+    --surface-color: #EAF4FB;       /* light card surface */
+    --text-color: #0B2239;          /* deep navy (outline) */
+    --muted-text: #335266;
+
+    /* Accents */
+    --primary-color: #18C1C2;       /* teal body */
+    --secondary-color: #FF6A5B;     /* coral/red belly */
+    --accent-color: #F2994A;        /* hourglass sand */
+    --cream: #FFF6E6;               /* clock face */
+    --header-footer-bg: var(--primary-color);
+    --on-primary: #0B2239;          /* text on teal bg */
+
+    /* Links & states */
+    --link-color: var(--text-color);
+    --link-hover-bg: rgba(11, 34, 57, 0.08);
+
+    /* Optional soft tints inspired by artwork */
+    --soft-teal: #68D9D7;
+    --soft-coral: #FF8A7A;
+    --soft-orange: #F6B479;
+    --soft-navy: #1E3550;
+
+    /* SwiftUI-style utility tints mapped to palette */
+    --soft-red: var(--secondary-color);
+    --soft-green: #81C784;
+    --soft-yellow: var(--accent-color);
+    --soft-blue: #64B5F6;
+    --soft-gray: #B0BEC5;
+    --dark-soft-gray: #37474F;
+
+    /* Purge Tint: live = soft-teal, test = soft-orange */
+    --purge-live: var(--soft-teal);
+    --purge-test: var(--soft-orange);
+
+    --font-family: 'Roboto', system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+}
+
+/* Global resets and base styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-family);
+    line-height: 1.6;
+}
+
+/* Generic surfaces (cards, sections) can opt-in */
+.section,
+.card {
+    background: var(--surface-color);
+    border: 1px solid rgba(11, 34, 57, 0.08);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(11, 34, 57, 0.12);
+}
+
+/* Links */
+a {
+    color: var(--link-color);
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 6px;
+    padding: 2px 4px;
+}
+
+a:hover,
+a:focus-visible {
+    background-color: var(--link-hover-bg);
+    outline: none;
+}
+
+/* Utility badges using palette */
+.badge-teal { background: var(--soft-teal); color: var(--on-primary); }
+.badge-coral { background: var(--soft-coral); color: #2B0B0B; }
+.badge-orange { background: var(--soft-orange); color: #3A1E00; }
